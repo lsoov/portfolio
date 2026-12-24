@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>lsoov | 포트폴리오</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="#hero" class="logo">lsoov</a>
+      <ul class="nav-menu">
+        <li><a href="#about">소개</a></li>
+        <li><a href="#skills">기술</a></li>
+        <li><a href="#projects">프로젝트</a></li>
+        <li><a href="#contact">연락하기</a></li>
+      </ul>
+      <div class="nav-buttons">
+        <button type="button" class="theme-toggle">다크 모드</button>
+        <button type="button" class="hamburger" aria-label="메뉴 열기">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <h1>안녕하세요,<br>사람의 마음을 읽는 개발자입니다</h1>
+      <p>산업광고심리학 전공에 AI·웹 개발 경험을 더해, 누구나 쓰기 편한 화면과 서비스를 만듭니다.</p>
+      <a href="#projects" class="btn">프로젝트 보러 가기</a>
+    </section>
+
+    <section id="about" class="section reveal">
+      <h2>About</h2>
+      <div class="about-content">
+        <img src="images/profile.jpg" alt="프로필 이미지" class="profile-img">
+        <div class="about-text">
+          <p class="about-greeting">안녕하세요! 👋</p>
+          <p>
+            <strong>산업광고심리학</strong>을 전공하며 사람의 행동과 마음을 이해하는 시선을 기르고,<br>
+            <strong>코디세이 AI 올인원 과정</strong>을 통해 개발 역량을 쌓고 있는 예비 개발자예요.
+          </p>
+          <p>
+            기술을 단순히 만드는 데서 그치지 않고, 처음 보는 사람도<br>
+            "어렵지 않고 쓰기 편하다"고 느낄 수 있는 화면과 서비스를 만드는 걸 좋아해요.<br>
+            Python, Docker, 웹 프론트엔드(HTML/CSS/JS)를 직접 부딪혀 배우면서 작은 기능이라도 끝까지 완성하고,<br>
+            그 과정을 깔끔하게 정리해 기록하는 습관을 기르고 있어요!
+          </p>
+      
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Docker</li>
+        <li>Git & GitHub</li>
+        <li>UX / 사용자 심리</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <h2>Projects</h2>
+      <div class="filter-buttons"></div>
+      <div class="project-list"></div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <form class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">이름</label>
+          <input type="text" id="name" name="name">
+          <p class="error-message"></p>
+        </div>
+        <div class="form-group">
+          <label for="email">이메일</label>
+          <input type="email" id="email" name="email">
+          <p class="error-message"></p>
+        </div>
+        <div class="form-group">
+          <label for="message">메시지</label>
+          <textarea id="message" name="message"></textarea>
+          <p class="error-message"></p>
+        </div>
+        <button type="submit" class="btn">보내기</button>
+        <p class="success-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026  My Portfolio. All rights reserved.</p>
+    <ul class="social-links">
+      <li><a href="https://github.com/lsoov" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="mailto:lsoov@naver.com">Email</a></li>
+    </ul>
+  </footer>
+
+  <button type="button" class="scroll-top" aria-label="맨 위로 가기">↑</button>
+</body>
+</html>
