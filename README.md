@@ -18,3 +18,18 @@
 - HTML5 (시맨틱 마크업)
 - CSS3 (CSS Variables, Flexbox, Grid, Media Query)
 - JavaScript (ES6+, Fetch API, IntersectionObserver)
+
+## 데스크톱/모바일/다크모드 스크린샷
+### 데스크톱 스크린샷 
+<img width="1920" height="982" alt="스크린샷(7)" src="https://github.com/user-attachments/assets/79186fc5-37c1-42b8-8bab-089836f1df34" />
+
+### 데스크톱 다크모드 스크린샷
+<img width="1920" height="955" alt="스크린샷(8)" src="https://github.com/user-attachments/assets/86192845-6dea-4fbc-8f04-b0528ff9d34c" />
+
+### 모바일 스크린샷 
+<img width="539" height="1000" alt="e28e960a-4c6b-4a7f-a2db-f423c4597161" src="https://github.com/user-attachments/assets/aac3a318-480e-4b62-a5a6-d935c5a23b74" />
+
+### 모바일 다크모드스키린샷
+<img width="461" height="975" alt="0a8b345b-e491-4186-9653-9faadcf65f01" src="https://github.com/user-attachments/assets/803c3f70-634e-4f23-8103-28df616f6bfd" />
+
+
