@@ -44,21 +44,30 @@ scrollTopBtn.addEventListener('click', () => {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 });
 
-// 4. 다크 모드
-const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-let theme = localStorage.getItem('theme') || (systemDark ? 'dark' : 'light');
+// 4. 다크 모드 (시스템 설정 자동 감지 + 실시간 변경 + 수동 토글)
+const systemDarkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+let theme = localStorage.getItem('theme') || (systemDarkQuery.matches ? 'dark' : 'light');
 
 const renderTheme = () => {
   root.dataset.theme = theme;
   themeToggle.textContent = theme === 'dark' ? '라이트 모드' : '다크 모드';
 };
 
-renderTheme(); // 처음 열었을 때 저장된 테마로 그리기
+renderTheme(); // 처음 열었을 때 테마 적용
 
+// 페이지가 열린 상태에서 OS(시스템) 다크 모드를 바꿨을 때 실시간 반영
+systemDarkQuery.addEventListener('change', (e) => {
+  if (!localStorage.getItem('theme')) {
+    theme = e.matches ? 'dark' : 'light';
+    renderTheme();
+  }
+});
+
+// 버튼을 직접 눌러서 변경할 때
 themeToggle.addEventListener('click', () => {
-  theme = theme === 'dark' ? 'light' : 'dark'; // ① 상태 바꾸기
-  localStorage.setItem('theme', theme);        // ② 저장하기
-  renderTheme();                               // ③ 화면 다시 그리기
+  theme = theme === 'dark' ? 'light' : 'dark';
+  localStorage.setItem('theme', theme);
+  renderTheme();
 });
 
 // 5. 스크롤 애니메이션
